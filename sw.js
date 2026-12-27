@@ -1,4 +1,4 @@
-const V="bretana-v4";
+const V="bretana-v5";
 const SHELL=["./","index.html","manifest.webmanifest","icon-192.png","logo.png","icon-512-maskable.png","icon-512.png","apple-touch-icon.png"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(V).then(c=>Promise.allSettled(SHELL.map(u=>c.add(u)))).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith("bretana-")&&x!==V&&x!=="bretana-tiles").map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
