@@ -803,6 +803,7 @@ ul{margin:6px 0 0;padding-left:20px}li{margin:4px 0}
   <div class="card hot"><h3>Plan barato: cena en el apartamento</h3><p class="muted">Ostras compradas por la mañana en Cancale, foie, pan, queso y sidra o champán del súper. A las 23:15, paseo a las murallas para recibir el año.</p><span class="tag ok">Recomendado</span></div>
   <div class="card"><h3>Brasserie Chateaubriand (dentro de las murallas)</h3><p class="muted">147 € por persona. Música, baile, copa de champán. Reserva con prepago.</p><span class="tag red">Caro</span></div>
   <h2>Comer bien y barato</h2>
+  <p class="muted">💜 = lo buscó la Charrita</p>
   <div id="eat"></div>
   <p class="muted">Ideas sin horarios confirmados: llama o mira antes de ir.</p>
 </section>
@@ -946,6 +947,7 @@ sEl.addEventListener("input",e=>{const k=e.target.dataset.k;if(!k)return;sv[k]=e
 
 const card=(a)=>`<div class="card"><h3>${a[0]}</h3><p class="muted">${a[1]}</p>${a[2].map(t=>`<span class="tag${t[1]?" "+t[1]:""}">${t[0]}</span>`).join("")}</div>`;
 document.getElementById("eat").innerHTML=[
+ ["💜 Crêperie mercado Nantes",'La buscó la Charrita. Para hoy, junto al mercadillo.<br><a href="https://share.google/cIyLvX6V4v2NcSsGK" target="_blank" rel="noopener">Ver en Google</a>',[["Elegida por la Charrita"],["Dom 27","red"]]],
  ["Ostras del Port de la Houle, Cancale","Puestos junto al puerto: compras la docena y te la comes allí o te la llevas.",[["Local"],["Económico","ok"]]],
  ["Crêperies de Saint-Malo","La Marie-Cécile (unos 25 € de media) y la Solid'Or en Saint-Servan, frente al mar.",[["Típico"]]],
  ["Puestos de Rochefort-en-Terre","Vino caliente, chocolate, ostras y crêpes por la noche mientras dura la iluminación.",[["27 dic"]]],
